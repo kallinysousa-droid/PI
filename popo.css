@@ -1,0 +1,56 @@
+
+body{text-align: center;}/*alinha texto*/
+
+.galeria {
+    display: flex; /*ativa o flex*/
+    justify-content: center; /*alinha as imagens horizontalmente*/
+    gap: 20px; /* Dar espaçamento para as imagens*/
+    flex-wrap: wrap; /*Permite pular/quebrar a linha*/
+    padding: 50px; /*Adiciona espaçãmento interno*/
+    background-color: #000000; /* Adiciona cor de fundo*/
+}
+
+.galeria img {
+    max-width: 200px; /*adciona a largura*/
+    height: auto; /*adicionar altura, é automatico)*/
+    border: 5px solid rgb(250, 244, 244); /*adcionar borda*/
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+    border-radius: 10px; /*adciona borda ao redor da imagem*/
+    transition: 0.3s; /*adciona sombra atras da imagem*/
+}
+
+
+.galeria img:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 25px rgb(94, 92, 92);
+}
+/*------------------------------------------------------------------------------------------------------------------------  */
+body{background-color: rgb(0, 0, 0);}
+h1{color: rgb(2, 20, 43);} /*Adiciona cor ao texto titulo*/
+    p{color: aliceblue;} /*Adiciona cor ao texto do paragrafo */
+h2{color: aliceblue;} /* define as cores do subtítulos*/
+/*---------------------------------------------------------------------------------------------------------------------*/
+
+
+.poiu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 50px;
+    background-color: #000000; 
+}
+
+.poiu img {
+    max-width: 200px;
+    height: auto;
+    border: 5px solid rgb(250, 244, 244); 
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.poiu img:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 25px rgb(94, 92, 92);
+}
