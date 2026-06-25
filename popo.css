@@ -1,36 +1,109 @@
 
+/* Centraliza o conteúdo do corpo da página */
 body{text-align: center;}/*alinha texto*/
 
-.galeria {
-    display: flex; /*ativa o flex*/
-    justify-content: center; /*alinha as imagens horizontalmente*/
-    gap: 20px; /* Dar espaçamento para as imagens*/
-    flex-wrap: wrap; /*Permite pular/quebrar a linha*/
-    padding: 50px; /*Adiciona espaçãmento interno*/
-    background-color: #000000; /* Adiciona cor de fundo*/
-}
-
-.galeria img {
-    max-width: 200px; /*adciona a largura*/
-    height: auto; /*adicionar altura, é automatico)*/
-    border: 5px solid rgb(250, 244, 244); /*adcionar borda*/
+/* Define o tamanho e a aparência geral das imagens */
+img {
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+    /* Faz a imagem aparecer como bloco e centraliza ela */
+    display: block;
+    /* Centraliza a imagem horizontalmente */
+    margin: 0 auto;
+    /* Adiciona uma borda branca à imagem */
+    border: 5px solid rgb(250, 244, 244);
+    /* Cria uma sombra ao redor da imagem */
     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
-    border-radius: 10px; /*adciona borda ao redor da imagem*/
-    transition: 0.3s; /*adciona sombra atras da imagem*/
+    /* Arredonda as bordas da imagem */
+    border-radius: 10px;
+    /* Suaviza a mudança de estilo */
+    transition: 0.3s;
 }
 
+/* Estilo especial para a foto de perfil no cabeçalho */
+header img {
+    width: 220px;
+    /* Faz a foto de perfil ficar quadrada */
+    height: 220px;
+    /* Deixa a foto redonda */
+    border-radius: 50%;
+}
 
-.galeria img:hover {
+/* Efeito ao passar o mouse sobre as imagens */
+img:hover {
+    /* Aumenta levemente a imagem ao passar o mouse */
     transform: scale(1.05);
     box-shadow: 0px 8px 25px rgb(94, 92, 92);
 }
 /*------------------------------------------------------------------------------------------------------------------------  */
+/* Fundo preto e cores dos textos */
 body{background-color: rgb(0, 0, 0);}
-h1{color: rgb(2, 20, 43);} /*Adiciona cor ao texto titulo*/
+/* Define a cor branca para os títulos principais */
+h1{color: rgb(255, 255, 255);} /*Adiciona cor ao texto titulo*/
+    /* Define a cor clara para os parágrafos */
     p{color: aliceblue;} /*Adiciona cor ao texto do paragrafo */
+/* Define a cor clara para os subtítulos */
 h2{color: aliceblue;} /* define as cores do subtítulos*/
 /*---------------------------------------------------------------------------------------------------------------------*/
 
+/* Container da galeria de imagens */
+.galeria {
+    /* Usa layout em coluna para organizar os blocos */
+    display: flex;
+    /* Coloca os blocos um embaixo do outro */
+    flex-direction: column;
+    /* Dá espaço entre os blocos */
+    gap: 20px;
+    /* Adiciona espaço interno ao redor da galeria */
+    padding: 30px 20px;
+    /* Fundo preto da galeria */
+    background-color: #000000;
+}
+
+/* Cada bloco de conteúdo com texto e imagens */
+.item-hobby {
+    /* Organiza o conteúdo em linha e permite quebra de linha */
+    display: flex;
+    /* Permite que os itens se organizem em várias linhas */
+    flex-wrap: wrap;
+    /* Centraliza os itens horizontalmente */
+    justify-content: center;
+    /* Espaço entre os itens */
+    gap: 15px;
+    /* Espaço abaixo de cada bloco */
+    margin-bottom: 25px;
+}
+
+.item-hobby > p {
+    /* Faz o parágrafo ocupar a linha inteira */
+    flex-basis: 100%;
+    /* Remove margem extra e deixa espaço abaixo */
+    margin: 0 0 10px 0;
+}
+
+.item-hobby > strong {
+    /* Faz o texto forte ocupar a linha inteira */
+    flex-basis: 100%;
+    /* Cor clara para o destaque */
+    color: aliceblue;
+    /* Espaço abaixo do destaque */
+    margin-bottom: 10px;
+}
+
+/* Grupo de imagens dentro de cada bloco */
+.grupo-imagens {
+    /* Organiza as imagens em linha e permite quebrar */
+    display: flex;
+    /* Permite que as imagens quebrem para a próxima linha */
+    flex-wrap: wrap;
+    /* Centraliza as imagens */
+    justify-content: center;
+    /* Espaço entre as imagens */
+    gap: 15px;
+    /* Faz o grupo ocupar a largura total */
+    width: 100%;
+}
 
 .poiu {
     display: flex;
@@ -39,18 +112,4 @@ h2{color: aliceblue;} /* define as cores do subtítulos*/
     flex-wrap: wrap;
     padding: 50px;
     background-color: #000000; 
-}
-
-.poiu img {
-    max-width: 200px;
-    height: auto;
-    border: 5px solid rgb(250, 244, 244); 
-    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
-    border-radius: 10px;
-    transition: 0.3s;
-}
-
-.poiu img:hover {
-    transform: scale(1.05);
-    box-shadow: 0px 8px 25px rgb(94, 92, 92);
 }

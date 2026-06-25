@@ -3,15 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- meta é para definir metadados da página -->
     <link rel="stylesheet" href="popo.css">
+    <!-- link é para vincular o arquivo CSS -->
     <title>Portifolio| Kalliny Gomes</title>
+    <!-- title define o título da página -->
 </head>
 <body>
-    <img src="" alt="">
+    <!-- header é o cabeçalho da página -->
+    <!-- body é o conteúdo principal da página -->
+    <!-- Início do cabeçalho da página -->
     <header>
+        <!-- Título principal do portfólio -->
         <h1 >Portfólio Pessoal</h1> 
+        <!-- Foto de perfil da pessoa -->
       <img src="./imagens/minha foto.jpg"  width="220"  style="border-radius: 50%; border:5px solid #ffffff;" alt="erro ao carregar imagem de Kalliny">
       
+        <!-- Menu de navegação para as seções da página -->
             <nav id="home">
                 <ul class="menu-nav">
                     <li><a href="#home">Início</a></li>
@@ -26,8 +34,15 @@
     </header>
 
     <main>
+    <!-- section é um container para seções de conteúdo -->
+    <!-- main é o conteúdo principal da página -->
+    <!-- Início do conteúdo principal da página -->
+    <!-- Seção sobre a pessoa -->
     <section id="sobre">
+        <!-- Título da seção de apresentação -->
         <h1>Quem eu sou</h1>
+        <!-- h1 cria os títulos -->
+        <!-- Texto com informações pessoais e acadêmicas -->
         <p>    Meu nome é Kalliny Gomes Sousa, tenho 16 anos e sou estudante do segundo ano do Ensino Médio <br>
              integrado ao curso de <strong> Tecnologia da Informação (TI)</strong> Instituto Federal do Tocantins (IFTO) <strong> – Campus <br>
               Formoso do Araguaia</strong>.Tenho interesse em aprender coisas novas e desenvolver conhecimentos tanto na <br>
@@ -37,69 +52,104 @@
         Estudante de TI.</p>
     </section>
 
+    <!-- Seção com hobbies e imagens relacionadas -->
     <section id="hobby">
+        <!-- Título da seção de hobbies -->
         <h2>Meu Hobby</h2>
-        <strong>Ler Manhwas</strong>
+        <!-- h2 é o subtítulo da seção -->
+        <!-- imagens Docker que agrupa os blocos de hobby -->
+        <!-- div cria uma caixa -->
+         <!-- class identifica um grupo de elementos, q serve para apliar o mesmo estilo a varios elementos -->
         <div class="galeria">
-        <div class="item-hobby">
+            <div class="item-hobby">
+                <!-- Subtítulo do primeiro hobby -->
+                 <!-- p é paragrafo -->
+                <h1>Ler mangás e manhwas</h1>
+                <p>No meu tempo livre gosto muito de ler mangás e manhwas e também assistir animes. Essas atividades <br>
+                fazem parte do meu entretenimento pessoal.</p>
+                <p>A leitura é, para mim, um verdadeiro conforto. Quando leio, sinto que posso me desconectar da realidade e entrar <br>
+                em mundos completamente diferentes, cheios de possibilidades. É um momento só meu, onde consigo relaxar, <br>
+                imaginar e viver novas experiências através das histórias.</p>
+                <!-- Grupo de imagens do hobby de leitura -->
+                 <!-- br é para quebrar linha -->
+                <div class="grupo-imagens">
+                    <img src="./imagens/manhwa1.webp" width="300" height="100" alt="">
+                    <img src="./imagens/manhwa.jpg" width="300" height="100" alt="">
+                    <img src="./imagens/manhwa2.webp" width="300" height="100" alt="">
+                    <!-- img serve para inserir imagens -->
+                     <!-- width e height definem o tamanho da imagem -->
+                </div>
+            </div>
 
-       
-        <p>No meu tempo livre gosto muito de ler mangás e manhwas e também assistir animes. Essas atividades <br>
-         fazem parte do meu entretenimento pessoal.</p>
-        <p>A leitura é, para mim, um verdadeiro conforto. Quando leio, sinto que posso me desconectar da realidade e entrar <br>
-        em mundos completamente diferentes, cheios de possibilidades. É um momento só meu, onde consigo relaxar, <br>
-        imaginar e viver novas experiências através das histórias.</p>
-            <img src="./imagens/manhwa1.webp" winth="300" height="100"  alt="">
-            <img src="./imagens/manhwa.jpg" width="300" height="100" >
-            <img src="./imagens/manhwa2.webp" width="300" height="100" alt="">
+            <div class="item-hobby">
+                <!-- Subtítulo do segundo hobby -->
+                <h1>Assistir animes</h1>
+                <p>Assistir animes no meu de aplicativo favorito faz parte do meu dia a dia e do meu momento de descanso. É uma <br>
+                forma de me distrair, aproveitar meu tempo livre e entrar em contato com diferentes histórias e estilos. Esses momentos também <br>
+                me ajudam a sair da rotina e aproveitar melhor o meu tempo de lazer.</p>
+                <!-- imagens do hobby de assistir animes -->
+                <div class="grupo-imagens">
+                    <img src="./imagens/Crunchy.webp" width="300" height="100" alt="">
+                    <img src="./imagens/JUJUTSU KAISEN.webp" width="300" height="100" alt="">
+                    <img src="./imagens/JUJUTSU.jpg" width="300" height="100" alt="erro ao carregar imagem de anime">
+                </div>
+            </div>
+
+            <div class="item-hobby">
+               <!-- Subtítulo do terceiro hobby -->
+               <h1>Ouvir música</h1>
+                <p>A música é uma forma de relaxamento muito importante para mim. Em momentos de estresse ou cansaço, ela me ajuda a <br>
+                acalmar a mente e organizar meus pensamentos. Além disso, ouvir música torna meu dia mais leve e me ajuda a encontrar <br>
+                equilíbrio emocional, sendo uma companhia constante na minha rotina.</p>
+                <!-- imagens do hobby de ouvir música -->
+                <div class="grupo-imagens">
+                    <img src="./imagens/mus.curt.jpeg" width="200" height="50" alt="">
+                    <img src="./imagens/mus.fav.jpeg" width="200" height="50" alt="">
+                </div>
+            </div>
+
+            <div class="item-hobby">
+                <!-- Subtítulo de hobby -->
+                <h1>Desenhar</h1>
+                <p>Desenhar é uma forma de tentar relaxar e expressar minhas ideias, mesmo que nem sempre seja fácil. Às vezes pode <br>
+                ser um pouco difícil não me estressar durante o processo, mas ainda assim é uma atividade que me desafia e me <br>
+                permite desenvolver minha criatividade. Com o tempo, busco melhorar e aproveitar mais esse momento.</p>
+                <!--imagens do hobby de desenhar -->
+                <div class="grupo-imagens">
+                    <img src="./imagens/hikaru.webp" width="300" height="100" alt="">
+                    <img src="./imagens/desenho2.webp" width="300" height="100" alt="">
+                    <img src="./imagens/desenho.webp" width="300" height="100" alt="Erro ao carregar imagem de desenho">
+                </div>
+            </div>
+
+            <div class="item-hobby">
+                <!-- Subtítulo da seção de lugares que deseja conhecer -->
+                <h1>Eu quero conhecer</h1>
+                <p>Tenho interesse em vários países diferentes, como Japão, ele é um país dos qual adimiro pois ele é considerado o pai dos mangás e animes, existem muitos pontos turisticos para otakos no japão e seria uma otima esperiencia poder visitar. França ele é considerado o país do romance, e eu amaria visitar os ponos turistivos dele.Coreia do Sul, é conhecido pelo país dos doramas e do kpop, de fato eu já gostei bastante de doramas e tenho meus favoritos mais a Coreia também é o país do manhwa que entre a categoria é a que eu mais me intereço pela lindas artes e historias. Cada um desses lugares tem uma cultura única e fascinante, que desperta minha curiosidade.</p>
+                <!-- Grupo de imagens dos países que deseja visitar -->
+                <div class="grupo-imagens">
+                    <img src="./imagens/coreia.do.sul.jpg" width="300" height="100" alt="">
+                    <img src="./imagens/fraça.jpg" width="300" height="100" alt="">
+                    <img src="./imagens/Japan.jpg" width="300" height="100" alt="">
+                </div>
+            </div>
         </div>
-
-        <div class="item-hobby">    
-            <strong>Assistir animes</strong>
-            <img src="./imagens/Crunchy.webp" width="300" height="100">
-            <img src="./imagens/desenho.webp"  width="300" height="100" alt="">
-            <img src="./imagens/JUJUTSU KAISEN.webp" width="300" height="100" alt="">
-
-            <p>Assistir animes no meu de aplicativo favorito faz parte do meu dia a dia e do meu momento de descanso. É uma <br>
-                 forma de me distrair, aproveitar meu tempo livre e entrar em contato com diferentes histórias e estilos. Esses momentos também <br>
-                  me ajudam a sair da rotina e aproveitar melhor o meu tempo de lazer.</p>
-        </div>
-
-
-        <div>
-            <strong>Ouvir musica</strong>
-            <img src="https://i.pinimg.com/736x/9c/86/3b/9c863b7a6ff0a99d67bb0ae350f5d2cf.jpg" width="300" height="100">
-            <p>A música é uma forma de relaxamento muito importante para mim. Em momentos de estresse ou cansaço, ela me ajuda a <br>
-                 acalmar a mente e organizar meus pensamentos. Além disso, ouvir música torna meu dia mais leve e me ajuda a encontrar <br>
-                  equilíbrio emocional, sendo uma companhia constante na minha rotina.</p>
-        </div>
-
-
-        <div class="item-hobby">
-            <p>Desenhar é uma forma de tentar relaxar e expressar minhas ideias, mesmo que nem sempre seja fácil. Às vezes pode <br>
-                 ser um pouco difícil não me estressar durante o processo, mas ainda assim é uma atividade que me desafia e me <br>
-                  permite desenvolver minha criatividade. Com o tempo, busco melhorar e aproveitar mais esse momento.</p>
-            <img src="./imagens/hikaru.webp" width="300" height="100">
-            <img src="./imagens/desenho.webp"  width="300" height="100" alt="">
-            <img src="./imagens/desenho2.webp" width="300" height="100" alt="">
- 
-        
-        </div>
-
-        </ul>
-        <h1>Eu quero conhecer</h1>
-        <p> Tenho interesse em varios países diferentes, e quero visitar
-
-        </p>
-    </section> 
-    <section id="inter">
-        <h1 >Meus interesses</h1>
-        <p >Tenho grande interesse pela leitura, pois acredito que ela é uma forma importante de explorar novos mundos <br>
-         e possibilidades. Através dos livros e histórias, é possível conhecer realidades completamente diferentes e viver <br>
-         experiências por meio da imaginação.</p>
     </section>
+
+    <!-- Seção com os interesses pessoais -->
+    <section id="inter">
+        <!-- Título da seção de interesses -->
+        <h1>Meus interesses</h1>
+        <p>Tenho grande interesse pela leitura, pois acredito que ela é uma forma importante de explorar novos mundos e possibilidades.</p>
+    </section>
+
+    <!-- Seção com planos futuros -->
     <section id="sonhos">
+        <!-- Título da seção sobre o futuro -->
         <h1 >Meu futuro</h1>
+         <img src="./imagens/UFT.jpg" width="300" height="100" alt="">
+         <img src="./imagens/direito.webp" width="300" height="100" alt="">
+         <img src="./imagens/form.direito.jpg" width="300" height="100" alt="">
         <p >Meu principal objetivo é ingressar em uma faculdade de Direito. Tenho interesse pelas leis e pelo funcionamento <br>
          da justiça, especialmente pelas questões  que ainda não entendo totalmente,  mas que despertam minha curiosidade <br> 
          e vontade de aprender mais. Acredito que estudar Direito pode abrir diversas possibilidades e caminhos para o <br>
@@ -108,7 +158,7 @@
 
     </section>
     </main>
-<!-- br quebra linha -->
+
 
 </body>
 </html>
